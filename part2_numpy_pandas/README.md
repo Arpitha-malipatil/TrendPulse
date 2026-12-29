@@ -98,3 +98,14 @@ This dataset will be used in the next parts of the TrendPulse project.
 - Handling missing and duplicate values.
 - Feature engineering.
 - Preparing datasets for visualization and SQL analysis.
+
+## Data Cleaning Decisions
+
+- Combined the USA, Great Britain, and India datasets.
+- Preserved missing values in likes and comment_count.
+- Created flags to identify missing engagement values.
+- Removed exact duplicate records.
+- Converted trending_date and publish_time into datetime formats.
+- Added category names using the categories dataset.
+- Excluded videos marked as removed or containing errors from the cleaned output.
+- Preserved the original dataset separately for analysis.
