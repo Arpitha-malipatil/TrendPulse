@@ -103,3 +103,33 @@ pip install -r requirements.txt
 ## 10. Conclusion
 
 This part demonstrates how SQL and spreadsheet tools can be used to organize, query, analyze, and present YouTube trending video data across multiple countries.
+
+## 11. Working with the SQLite Database
+
+The project uses SQLite to store and analyze the combined YouTube trending dataset.
+
+The database file is available at:
+
+`outputs/trendpulse.db`
+
+The main database table is:
+
+`youtube_trends`
+
+Example SQL query to retrieve the total number of records:
+
+```sql
+SELECT COUNT(*) AS total_records
+FROM youtube_trends;
+```
+
+Example SQL query to compare total views by country:
+
+```sql
+SELECT country, SUM(views) AS total_views
+FROM youtube_trends
+GROUP BY country
+ORDER BY total_views DESC;
+```
+
+These queries help explore the dataset and understand video performance across different countries.
