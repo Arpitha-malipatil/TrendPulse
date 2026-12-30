@@ -132,3 +132,19 @@ The analysis provides a foundation for understanding the dataset and communicati
 - Missing engagement values can affect calculations.
 - Engagement rate can be unusually high for records with very low views.
 - Correlation does not establish a cause-and-effect relationship.
+
+## Key Analysis Outputs
+
+The notebook generates the following outputs:
+
+- Statistical summaries of numerical columns.
+- Missing-value reports.
+- Country-wise performance comparison charts.
+- Category-wise views analysis.
+- Engagement rate comparisons.
+- Correlation heatmap.
+- Monthly and weekly trending activity charts.
+- Publishing-hour analysis.
+- Top-performing video and channel tables.
+- Data quality summaries.
+- Business insights and recommendations.
